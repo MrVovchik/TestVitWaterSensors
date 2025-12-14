@@ -1,0 +1,7 @@
+table {
+    border-collapse: collapse;
+}
+
+.critical {
+    background-color: #ffcccc;
+}
